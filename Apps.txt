@@ -4,7 +4,7 @@ Program                  Version
 -----------------------  -----------
 ElderVox                 1.0.1
 EncycloVox               1.0.1
-PECompatApp              1.0.4
+PECompatApp              1.0.7
 RuneVox                  1.0.0
 SoulVox                  1.0.0
 VoxAuto                  1.0.0
