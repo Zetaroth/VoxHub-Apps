@@ -15,7 +15,7 @@ VoxClock                 1.0.0
 VoxelCraft               1.0.0
 VoxPDF                   1.3.0
 VoxRD                    1.0.0
-VoxStudio                1.0.1
+VoxStudio                1.1.0
 VoxSX                    1.0.1
 VoxSX2                   1.0.3
 VoxVM                    1.0.0
