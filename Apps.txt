@@ -13,10 +13,10 @@ VoxBA                    1.0.0
 VoxCap                   1.0.2
 VoxClock                 1.0.0
 VoxelCraft               1.0.0
-VoxelCraftVpp            1.0.2
+VoxelCraftVpp            1.0.4
 VoxPDF                   1.3.0
 VoxRD                    1.0.0
-VoxStudio                1.7.0
+VoxStudio                1.8.0
 VoxSX                    1.0.1
 VoxSX2                   1.0.3
 VoxVM                    1.0.0
