@@ -7,7 +7,7 @@ EncycloVox               1.0.1
 MediaHub                 1.0.0
 PECompatApp              1.0.40
 RuneVox                  1.0.0
-SoulVox                  1.1.0
+SoulVox                  1.2.0
 VoxAuto                  1.0.0
 VoxB                     1.0.0
 VoxBA                    1.0.0
