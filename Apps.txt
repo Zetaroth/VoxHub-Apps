@@ -4,7 +4,7 @@ Program                  Version
 -----------------------  -----------
 ElderVox                 1.3.0
 EncycloVox               1.0.1
-MediaHub                 1.0.0
+MediaHub                 1.0.1
 PECompatApp              1.0.40
 RuneVox                  1.0.0
 SoulVox                  1.2.0
