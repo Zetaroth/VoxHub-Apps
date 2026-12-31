@@ -10,7 +10,7 @@ SoulVox                  1.2.1
 VoxAuto                  1.0.0
 VoxB                     1.0.0
 VoxBA                    1.0.0
-VoxCap                   1.0.2
+VoxCap                   1.0.3
 VoxClock                 1.0.0
 VoxelCraft               1.0.0
 VoxelCraftVpp            1.0.5
